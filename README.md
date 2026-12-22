@@ -25,10 +25,6 @@ A responsive multi-page fitness and gym website built using HTML, CSS, JavaScrip
 3. Start the server using `node server.js` (or `npm start`).
 4. Open `http://localhost:3000` in your browser.
 
-## Live Demo
-
-[View FitZone Website](YAHAN-APNA-LIVE-LINK-DAALNA)
-
 ## Author
 
 **Mayank** (MAYANK-git07)
